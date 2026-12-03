@@ -1,35 +1,13 @@
 {
-  "generatedAt": "2026-12-03T00:57:06.860Z",
-  "generatedAtTaipei": "2026-12-03 08:57:06",
+  "generatedAt": "2026-12-03T03:36:59.403Z",
+  "generatedAtTaipei": "2026-12-03 11:36:59",
   "sources": {
     "note": "每個標的依序嘗試多個來源，實際採用的記在該標的的 via 欄位",
     "order": "台股：證交所 → Stooq → Yahoo　｜　其他：Stooq → Yahoo"
   },
   "ok": 14,
   "failed": 0,
-  "crossCheck": {
-    "tsmc": {
-      "primary": 2280,
-      "via": "mis:2330",
-      "twse": 2310,
-      "agree": null,
-      "note": "跳過對帳：mis:2330 是 2026-12-03、證交所是 2026-12-02，不同交易日"
-    },
-    "e0050": {
-      "primary": 97.3,
-      "via": "mis:0050",
-      "twse": 97.3,
-      "agree": null,
-      "note": "跳過對帳：mis:0050 是 2026-12-03、證交所是 2026-12-02，不同交易日"
-    },
-    "e0056": {
-      "primary": 48.02,
-      "via": "mis:0056",
-      "twse": 48.02,
-      "agree": null,
-      "note": "跳過對帳：mis:0056 是 2026-12-03、證交所是 2026-12-02，不同交易日"
-    }
-  },
+  "crossCheck": {},
   "data": {
     "twii": {
       "name": "加權指數",
@@ -43,46 +21,53 @@
       "marketState": "CLOSED",
       "asOf": "2026-12-02",
       "triedBefore": [
-        "mis:t00 → MIS 沒有可用價格（z/pz/五檔都是空的）"
+        "mis:t00 → MIS 沒有這一檔：t00"
       ]
     },
     "tsmc": {
       "name": "台積電",
       "group": "tsmc",
       "dp": 2,
-      "via": "mis:2330",
-      "price": 2280,
-      "prevClose": 2310,
-      "change": -30,
-      "pct": -1.2987,
+      "via": "twseStock:2330",
+      "price": 2310,
+      "prevClose": 2280,
+      "change": 30,
+      "pct": 1.3158,
       "marketState": "CLOSED",
-      "asOf": "2026-12-03"
+      "asOf": "2026-12-02",
+      "triedBefore": [
+        "mis:2330 → MIS 沒有這一檔：2330"
+      ]
     },
     "e0050": {
       "name": "元大台灣50",
       "group": "e0050",
       "dp": 2,
-      "via": "mis:0050",
+      "via": "twseStock:0050",
       "price": 97.3,
-      "prevClose": 97.3,
+      "prevClose": null,
       "change": null,
       "pct": null,
-      "noSessionData": true,
       "marketState": "CLOSED",
-      "asOf": "2026-12-03"
+      "asOf": "2026-12-02",
+      "triedBefore": [
+        "mis:0050 → MIS 沒有這一檔：0050"
+      ]
     },
     "e0056": {
       "name": "元大高股息",
       "group": "e0056",
       "dp": 2,
-      "via": "mis:0056",
+      "via": "twseStock:0056",
       "price": 48.02,
-      "prevClose": 48.02,
+      "prevClose": null,
       "change": null,
       "pct": null,
-      "noSessionData": true,
       "marketState": "CLOSED",
-      "asOf": "2026-12-03"
+      "asOf": "2026-12-02",
+      "triedBefore": [
+        "mis:0056 → MIS 沒有這一檔：0056"
+      ]
     },
     "adr": {
       "name": "台積電 ADR",
@@ -161,10 +146,10 @@
       "group": "n225",
       "dp": 2,
       "via": "cnbc:.N225",
-      "price": 60916.92,
+      "price": 61468.49,
       "prevClose": 60632.73,
-      "change": 284.19,
-      "pct": 0.4687,
+      "change": 835.76,
+      "pct": 1.3784,
       "marketState": "REG_MKT",
       "asOf": null
     },
@@ -173,10 +158,10 @@
       "group": "kospi",
       "dp": 2,
       "via": "cnbc:.KS11",
-      "price": 5392.71,
+      "price": 5494.37,
       "prevClose": 5348.86,
-      "change": 43.85,
-      "pct": 0.8198,
+      "change": 145.51,
+      "pct": 2.7204,
       "marketState": "REG_MKT",
       "asOf": null
     },
@@ -185,10 +170,10 @@
       "group": "txf",
       "dp": 0,
       "via": "taifex:TXF",
-      "price": 41240,
+      "price": 42033,
       "prevClose": 41117,
-      "change": 123,
-      "pct": 0.2991,
+      "change": 916,
+      "pct": 2.2278,
       "marketState": null,
       "asOf": null,
       "contract": "臺指期126"
@@ -851,8 +836,8 @@
   "adrPremium": {
     "converted": 2442.61,
     "fxAsOf": "2026-12-03",
-    "premiumPct": 7.13,
-    "impliedOpen": 2234,
+    "premiumPct": 5.74,
+    "impliedOpen": 2263,
     "note": "台積電 ADR 長期有一到二成結構性溢價，看溢價率的『變化』而不是絕對值"
   }
 }
