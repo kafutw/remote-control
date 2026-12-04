@@ -1,73 +1,83 @@
 {
-  "generatedAt": "2026-12-04T05:04:42.891Z",
-  "generatedAtTaipei": "2026-12-04 13:04:42",
+  "generatedAt": "2026-12-04T06:20:47.851Z",
+  "generatedAtTaipei": "2026-12-04 14:20:47",
   "sources": {
     "note": "每個標的依序嘗試多個來源，實際採用的記在該標的的 via 欄位",
     "order": "台股：證交所 → Stooq → Yahoo　｜　其他：Stooq → Yahoo"
   },
   "ok": 14,
   "failed": 0,
-  "crossCheck": {},
+  "crossCheck": {
+    "tsmc": {
+      "primary": 2260,
+      "via": "mis:2330",
+      "twse": 2315,
+      "agree": null,
+      "note": "跳過對帳：mis:2330 是 2026-12-04、證交所是 2026-12-03，不同交易日"
+    },
+    "e0050": {
+      "primary": 96.4,
+      "via": "mis:0050",
+      "twse": 99.2,
+      "agree": null,
+      "note": "跳過對帳：mis:0050 是 2026-12-04、證交所是 2026-12-03，不同交易日"
+    },
+    "e0056": {
+      "primary": 48.22,
+      "via": "mis:0056",
+      "twse": 48.99,
+      "agree": null,
+      "note": "跳過對帳：mis:0056 是 2026-12-04、證交所是 2026-12-03，不同交易日"
+    }
+  },
   "data": {
     "twii": {
       "name": "加權指數",
       "group": "twii",
       "dp": 2,
-      "via": "twseIndex:-",
-      "price": 42043.09,
-      "prevClose": null,
-      "change": null,
-      "pct": null,
+      "via": "mis:t00",
+      "price": 40963.46,
+      "prevClose": 42043.09,
+      "change": -1079.63,
+      "pct": -2.5679,
       "marketState": "CLOSED",
-      "asOf": "2026-12-03",
-      "triedBefore": [
-        "mis:t00 → MIS 沒有這一檔：t00"
-      ]
+      "asOf": "2026-12-04"
     },
     "tsmc": {
       "name": "台積電",
       "group": "tsmc",
       "dp": 2,
-      "via": "twseStock:2330",
-      "price": 2315,
-      "prevClose": 2310,
-      "change": 5,
-      "pct": 0.2165,
+      "via": "mis:2330",
+      "price": 2260,
+      "prevClose": 2315,
+      "change": -55,
+      "pct": -2.3758,
       "marketState": "CLOSED",
-      "asOf": "2026-12-03",
-      "triedBefore": [
-        "mis:2330 → MIS 沒有這一檔：2330"
-      ]
+      "asOf": "2026-12-04"
     },
     "e0050": {
       "name": "元大台灣50",
       "group": "e0050",
       "dp": 2,
-      "via": "twseStock:0050",
-      "price": 99.2,
-      "prevClose": 97.3,
-      "change": 1.9,
-      "pct": 1.9527,
+      "via": "mis:0050",
+      "price": 96.4,
+      "prevClose": 99.2,
+      "change": -2.8,
+      "pct": -2.8226,
       "marketState": "CLOSED",
-      "asOf": "2026-12-03",
-      "triedBefore": [
-        "mis:0050 → MIS 沒有這一檔：0050"
-      ]
+      "asOf": "2026-12-04"
     },
     "e0056": {
       "name": "元大高股息",
       "group": "e0056",
       "dp": 2,
-      "via": "twseStock:0056",
-      "price": 48.99,
-      "prevClose": 48.02,
-      "change": 0.97,
-      "pct": 2.02,
+      "via": "mis:0056",
+      "price": 48.22,
+      "prevClose": 48.99,
+      "change": -0.77,
+      "pct": -1.5717,
       "marketState": "CLOSED",
-      "asOf": "2026-12-03",
-      "triedBefore": [
-        "mis:0056 → MIS 沒有這一檔：0056"
-      ]
+      "asOf": "2026-12-04"
     },
     "adr": {
       "name": "台積電 ADR",
@@ -151,10 +161,10 @@
       "group": "n225",
       "dp": 2,
       "via": "cnbc:.N225",
-      "price": 60462.67,
+      "price": 59950.78,
       "prevClose": 61609.9,
-      "change": -1147.23,
-      "pct": -1.8621,
+      "change": -1659.12,
+      "pct": -2.6929,
       "marketState": "REG_MKT",
       "asOf": null
     },
@@ -163,10 +173,10 @@
       "group": "kospi",
       "dp": 2,
       "via": "cnbc:.KS11",
-      "price": 5378.36,
+      "price": 5230.92,
       "prevClose": 5518.27,
-      "change": -139.91,
-      "pct": -2.5354,
+      "change": -287.35,
+      "pct": -5.2072,
       "marketState": "REG_MKT",
       "asOf": null
     },
@@ -175,10 +185,10 @@
       "group": "txf",
       "dp": 0,
       "via": "taifex:TXF",
-      "price": 41085,
+      "price": 40690,
       "prevClose": 42022,
-      "change": -937,
-      "pct": -2.2298,
+      "change": -1332,
+      "pct": -3.1698,
       "marketState": null,
       "asOf": null,
       "contract": "臺指期126"
@@ -837,7 +847,7 @@
   "adrPremium": {
     "converted": 2477.32,
     "fxAsOf": "2026-12-04",
-    "premiumPct": 7.01,
+    "premiumPct": 9.62,
     "impliedOpen": null,
     "note": "台積電 ADR 長期有一到二成結構性溢價，看溢價率的『變化』而不是絕對值"
   }
