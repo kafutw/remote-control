@@ -1,12 +1,17 @@
 {
  "date": "2026-12-04",
- "updatedTaipei": "08:14",
+ "updatedTaipei": "08:20",
  "series": {
   "nikkei": {
    "name": "日經 225",
    "dp": 0,
    "prevClose": 61609.9,
-   "points": []
+   "points": [
+    [
+     "08:20",
+     61670.67
+    ]
+   ]
   },
   "kospi": {
    "name": "韓國 KOSPI",
