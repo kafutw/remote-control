@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-04T00:24:32.567Z",
-  "generatedAtTaipei": "2026-12-04 08:24:32",
+  "generatedAt": "2026-12-04T01:58:15.231Z",
+  "generatedAtTaipei": "2026-12-04 09:58:15",
   "sources": {
     "note": "每個標的依序嘗試多個來源，實際採用的記在該標的的 via 欄位",
     "order": "台股：證交所 → Stooq → Yahoo　｜　其他：Stooq → Yahoo"
   },
-  "ok": 13,
-  "failed": 1,
+  "ok": 14,
+  "failed": 0,
   "crossCheck": {},
   "data": {
     "twii": {
@@ -21,7 +21,7 @@
       "marketState": "CLOSED",
       "asOf": "2026-12-03",
       "triedBefore": [
-        "mis:t00 → MIS 沒有可用價格（z/pz/五檔都是空的）"
+        "mis:t00 → MIS 沒有這一檔：t00"
       ]
     },
     "tsmc": {
@@ -36,7 +36,7 @@
       "marketState": "CLOSED",
       "asOf": "2026-12-03",
       "triedBefore": [
-        "mis:2330 → MIS 沒有可用價格（z/pz/五檔都是空的）"
+        "mis:2330 → MIS 沒有這一檔：2330"
       ]
     },
     "e0050": {
@@ -51,7 +51,7 @@
       "marketState": "CLOSED",
       "asOf": "2026-12-03",
       "triedBefore": [
-        "mis:0050 → MIS 沒有可用價格（z/pz/五檔都是空的）"
+        "mis:0050 → MIS 沒有這一檔：0050"
       ]
     },
     "e0056": {
@@ -66,7 +66,7 @@
       "marketState": "CLOSED",
       "asOf": "2026-12-03",
       "triedBefore": [
-        "mis:0056 → MIS 沒有可用價格（z/pz/五檔都是空的）"
+        "mis:0056 → MIS 沒有這一檔：0056"
       ]
     },
     "adr": {
@@ -146,10 +146,10 @@
       "group": "n225",
       "dp": 2,
       "via": "cnbc:.N225",
-      "price": 61676.67,
+      "price": 61868.06,
       "prevClose": 61609.9,
-      "change": 66.77,
-      "pct": 0.1084,
+      "change": 258.16,
+      "pct": 0.419,
       "marketState": "REG_MKT",
       "asOf": null
     },
@@ -158,17 +158,25 @@
       "group": "kospi",
       "dp": 2,
       "via": "cnbc:.KS11",
-      "price": 5593.09,
+      "price": 5641.29,
       "prevClose": 5518.27,
-      "change": 74.82,
-      "pct": 1.3559,
+      "change": 123.02,
+      "pct": 2.2293,
       "marketState": "REG_MKT",
       "asOf": null
     },
     "txf": {
       "name": "台指期",
       "group": "txf",
-      "error": "全部來源都失敗｜taifex:TXF → 沒有 CLastPrice（可能非交易時段）"
+      "dp": 0,
+      "via": "taifex:TXF",
+      "price": 42234,
+      "prevClose": 42022,
+      "change": 212,
+      "pct": 0.5045,
+      "marketState": null,
+      "asOf": null,
+      "contract": "臺指期126"
     },
     "usdtwd": {
       "name": "USD／TWD",
