@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-04T06:20:47.851Z",
-  "generatedAtTaipei": "2026-12-04 14:20:47",
+  "generatedAt": "2026-12-04T11:18:36.541Z",
+  "generatedAtTaipei": "2026-12-04 19:18:36",
   "sources": {
     "note": "每個標的依序嘗試多個來源，實際採用的記在該標的的 via 欄位",
     "order": "台股：證交所 → Stooq → Yahoo　｜　其他：Stooq → Yahoo"
@@ -89,7 +89,7 @@
       "change": null,
       "pct": null,
       "noSessionData": true,
-      "marketState": "POST_MKT",
+      "marketState": "PRE_MKT",
       "asOf": null
     },
     "sox": {
@@ -149,10 +149,10 @@
       "group": "vix",
       "dp": 2,
       "via": "cnbc:.VIX",
-      "price": 18.46,
-      "prevClose": 18.38,
-      "change": 0.08,
-      "pct": 0.4353,
+      "price": 20.16,
+      "prevClose": 18.46,
+      "change": 1.7,
+      "pct": 9.2091,
       "marketState": "REG_MKT",
       "asOf": null
     },
@@ -161,10 +161,10 @@
       "group": "n225",
       "dp": 2,
       "via": "cnbc:.N225",
-      "price": 59950.78,
+      "price": 59944.73,
       "prevClose": 61609.9,
-      "change": -1659.12,
-      "pct": -2.6929,
+      "change": -1665.17,
+      "pct": -2.7028,
       "marketState": "REG_MKT",
       "asOf": null
     },
@@ -173,10 +173,10 @@
       "group": "kospi",
       "dp": 2,
       "via": "cnbc:.KS11",
-      "price": 5230.92,
+      "price": 5241.55,
       "prevClose": 5518.27,
-      "change": -287.35,
-      "pct": -5.2072,
+      "change": -276.72,
+      "pct": -5.0146,
       "marketState": "REG_MKT",
       "asOf": null
     },
@@ -465,29 +465,23 @@
     "lit": false,
     "reasons": [],
     "ready": true,
-    "last": 9689.54,
+    "last": 10805.73,
     "reach": {
       "lo": 4754.63,
       "hi": 16800.76,
-      "days": 84,
+      "days": 85,
       "fired": 48,
-      "fireRate": 0.5714285714285714,
+      "fireRate": 0.5647058823529412,
       "breakoutReachable": true
     },
     "thresholds": {
       "breakout": 11000,
       "overheat": 13000
     },
-    "complete": 84,
+    "complete": 85,
     "incomplete": 22,
     "latestPartial": false,
     "series": [
-      {
-        "date": "2026-09-04",
-        "twse": 8582.45,
-        "tpex": 1955.29,
-        "total": 10537.74
-      },
       {
         "date": "2026-09-07",
         "twse": 9979.45,
@@ -841,6 +835,12 @@
         "twse": 7834.12,
         "tpex": 1855.42,
         "total": 9689.54
+      },
+      {
+        "date": "2026-12-04",
+        "twse": 8833.72,
+        "tpex": 1972.01,
+        "total": 10805.73
       }
     ]
   },
