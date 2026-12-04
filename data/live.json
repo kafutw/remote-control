@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-04T01:58:15.231Z",
-  "generatedAtTaipei": "2026-12-04 09:58:15",
+  "generatedAt": "2026-12-04T03:32:24.183Z",
+  "generatedAtTaipei": "2026-12-04 11:32:24",
   "sources": {
     "note": "每個標的依序嘗試多個來源，實際採用的記在該標的的 via 欄位",
     "order": "台股：證交所 → Stooq → Yahoo　｜　其他：Stooq → Yahoo"
@@ -146,10 +146,10 @@
       "group": "n225",
       "dp": 2,
       "via": "cnbc:.N225",
-      "price": 61868.06,
+      "price": 61257.45,
       "prevClose": 61609.9,
-      "change": 258.16,
-      "pct": 0.419,
+      "change": -352.45,
+      "pct": -0.5721,
       "marketState": "REG_MKT",
       "asOf": null
     },
@@ -158,10 +158,10 @@
       "group": "kospi",
       "dp": 2,
       "via": "cnbc:.KS11",
-      "price": 5641.29,
+      "price": 5442.7,
       "prevClose": 5518.27,
-      "change": 123.02,
-      "pct": 2.2293,
+      "change": -75.57,
+      "pct": -1.3695,
       "marketState": "REG_MKT",
       "asOf": null
     },
@@ -170,10 +170,10 @@
       "group": "txf",
       "dp": 0,
       "via": "taifex:TXF",
-      "price": 42234,
+      "price": 41336,
       "prevClose": 42022,
-      "change": 212,
-      "pct": 0.5045,
+      "change": -686,
+      "pct": -1.6325,
       "marketState": null,
       "asOf": null,
       "contract": "臺指期126"
