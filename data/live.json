@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-08T15:20:26.380Z",
-  "generatedAtTaipei": "2026-12-08 23:20:26",
+  "generatedAt": "2026-12-08T17:10:32.475Z",
+  "generatedAtTaipei": "2026-12-09 01:10:32",
   "sources": {
     "note": "每個標的依序嘗試多個來源，實際採用的記在該標的的 via 欄位",
     "order": "台股：證交所 → Stooq → Yahoo　｜　其他：Stooq → Yahoo"
@@ -84,10 +84,10 @@
       "group": "adr",
       "dp": 2,
       "via": "cnbc:TSM",
-      "price": 342.78,
+      "price": 339.67,
       "prevClose": 340.8,
-      "change": 1.98,
-      "pct": 0.581,
+      "change": -1.13,
+      "pct": -0.3316,
       "marketState": "REG_MKT",
       "asOf": null
     },
@@ -96,10 +96,10 @@
       "group": "sox",
       "dp": 2,
       "via": "cnbc:.SOX",
-      "price": 8980.682,
+      "price": 8904.63,
       "prevClose": 8991.846,
-      "change": -11.164,
-      "pct": -0.1242,
+      "change": -87.216,
+      "pct": -0.9699,
       "marketState": "REG_MKT",
       "asOf": null
     },
@@ -108,10 +108,10 @@
       "group": "ixic",
       "dp": 2,
       "via": "cnbc:.IXIC",
-      "price": 23949.38,
+      "price": 23905.097,
       "prevClose": 23826.036,
-      "change": 123.344,
-      "pct": 0.5177,
+      "change": 79.061,
+      "pct": 0.3318,
       "marketState": "REG_MKT",
       "asOf": null
     },
@@ -120,10 +120,10 @@
       "group": "gspc",
       "dp": 2,
       "via": "cnbc:.SPX",
-      "price": 7243.15,
+      "price": 7230.15,
       "prevClose": 7222.54,
-      "change": 20.61,
-      "pct": 0.2854,
+      "change": 7.61,
+      "pct": 0.1054,
       "marketState": "REG_MKT",
       "asOf": null
     },
@@ -132,10 +132,10 @@
       "group": "dji",
       "dp": 2,
       "via": "cnbc:.DJI",
-      "price": 50502.02,
+      "price": 50504.39,
       "prevClose": 50420.61,
-      "change": 81.41,
-      "pct": 0.1615,
+      "change": 83.78,
+      "pct": 0.1662,
       "marketState": "REG_MKT",
       "asOf": null
     },
@@ -144,10 +144,10 @@
       "group": "vix",
       "dp": 2,
       "via": "cnbc:.VIX",
-      "price": 22.34,
+      "price": 22.48,
       "prevClose": 23.26,
-      "change": -0.92,
-      "pct": -3.9553,
+      "change": -0.78,
+      "pct": -3.3534,
       "marketState": "REG_MKT",
       "asOf": null
     },
@@ -840,10 +840,10 @@
     ]
   },
   "adrPremium": {
-    "converted": 2261.56,
+    "converted": 2241.04,
     "fxAsOf": "2026-12-08",
-    "premiumPct": 6.18,
-    "impliedOpen": 2142,
+    "premiumPct": 5.21,
+    "impliedOpen": 2123,
     "note": "台積電 ADR 長期有一到二成結構性溢價，看溢價率的『變化』而不是絕對值"
   }
 }
