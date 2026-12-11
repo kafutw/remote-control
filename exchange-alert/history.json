@@ -2549,13 +2549,22 @@
       "source": "open.er-api.com(國際中價)",
       "asof": "2026-12-10 08:02",
       "fetched": "2026-12-10 23:50"
+    },
+    {
+      "date": "2026-12-11",
+      "usd_twd": 33.0741,
+      "usd_jpy": 161.429,
+      "jpy_twd": 0.20488,
+      "source": "open.er-api.com(國際中價)",
+      "asof": "2026-12-11 08:02",
+      "fetched": "2026-12-12 00:58"
     }
   ],
   "last_alerts": {
-    "usdtwd_high": "2026-12-09",
+    "usdtwd_high": "2026-12-11",
     "jpy_cheap": "2026-09-02",
-    "roll_usd_twd_high": "2026-11-06",
-    "usdtwd_very_high": "2026-12-09"
+    "roll_usd_twd_high": "2026-12-11",
+    "usdtwd_very_high": "2026-12-11"
   },
   "backfilled": true
 }
