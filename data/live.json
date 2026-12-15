@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T20:12:46.792Z",
-  "generatedAtTaipei": "2026-12-16 04:12:46",
+  "generatedAt": "2026-12-15T22:01:37.328Z",
+  "generatedAtTaipei": "2026-12-16 06:01:37",
   "sources": {
     "note": "每個標的依序嘗試多個來源，實際採用的記在該標的的 via 欄位",
     "order": "台股：證交所 → Stooq → Yahoo　｜　其他：Stooq → Yahoo"
@@ -11,23 +11,26 @@
     "tsmc": {
       "primary": 2000,
       "via": "mis:2330",
-      "twse": 2050,
-      "agree": null,
-      "note": "跳過對帳：mis:2330 是 2026-12-15、證交所是 2026-12-14，不同交易日"
+      "twse": 2000,
+      "diffPct": 0,
+      "agree": true,
+      "note": "兩個來源一致"
     },
     "e0050": {
       "primary": 85,
       "via": "mis:0050",
-      "twse": 87.05,
-      "agree": null,
-      "note": "跳過對帳：mis:0050 是 2026-12-15、證交所是 2026-12-14，不同交易日"
+      "twse": 85,
+      "diffPct": 0,
+      "agree": true,
+      "note": "兩個來源一致"
     },
     "e0056": {
       "primary": 43.3,
       "via": "mis:0056",
-      "twse": 44.52,
-      "agree": null,
-      "note": "跳過對帳：mis:0056 是 2026-12-15、證交所是 2026-12-14，不同交易日"
+      "twse": 43.3,
+      "diffPct": 0,
+      "agree": true,
+      "note": "兩個來源一致"
     }
   },
   "data": {
@@ -84,11 +87,11 @@
       "group": "adr",
       "dp": 2,
       "via": "cnbc:TSM",
-      "price": 320.01,
+      "price": 317.41,
       "prevClose": 323.2,
-      "change": -3.19,
-      "pct": -0.987,
-      "marketState": "REG_MKT",
+      "change": -5.79,
+      "pct": -1.7915,
+      "marketState": "POST_MKT",
       "asOf": null
     },
     "sox": {
@@ -96,10 +99,10 @@
       "group": "sox",
       "dp": 2,
       "via": "cnbc:.SOX",
-      "price": 8968.762,
+      "price": 8840.186,
       "prevClose": 8886.083,
-      "change": 82.679,
-      "pct": 0.9304,
+      "change": -45.897,
+      "pct": -0.5165,
       "marketState": "REG_MKT",
       "asOf": null
     },
@@ -108,10 +111,10 @@
       "group": "ixic",
       "dp": 2,
       "via": "cnbc:.IXIC",
-      "price": 23301.653,
+      "price": 23106.427,
       "prevClose": 23308.749,
-      "change": -7.096,
-      "pct": -0.0304,
+      "change": -202.322,
+      "pct": -0.868,
       "marketState": "REG_MKT",
       "asOf": null
     },
@@ -120,10 +123,10 @@
       "group": "gspc",
       "dp": 2,
       "via": "cnbc:.SPX",
-      "price": 6941.05,
+      "price": 6893.46,
       "prevClose": 6984.58,
-      "change": -43.53,
-      "pct": -0.6232,
+      "change": -91.12,
+      "pct": -1.3046,
       "marketState": "REG_MKT",
       "asOf": null
     },
@@ -132,10 +135,10 @@
       "group": "dji",
       "dp": 2,
       "via": "cnbc:.DJI",
-      "price": 47940.6,
+      "price": 47713.51,
       "prevClose": 48499.55,
-      "change": -558.95,
-      "pct": -1.1525,
+      "change": -786.04,
+      "pct": -1.6207,
       "marketState": "REG_MKT",
       "asOf": null
     },
@@ -144,10 +147,10 @@
       "group": "vix",
       "dp": 2,
       "via": "cnbc:.VIX",
-      "price": 24.33,
+      "price": 25.4,
       "prevClose": 24.61,
-      "change": -0.28,
-      "pct": -1.1377,
+      "change": 0.79,
+      "pct": 3.2101,
       "marketState": "REG_MKT",
       "asOf": null
     },
@@ -157,9 +160,10 @@
       "dp": 2,
       "via": "cnbc:.N225",
       "price": 58198.21,
-      "prevClose": 58683.56,
-      "change": -485.35,
-      "pct": -0.8271,
+      "prevClose": 58198.21,
+      "change": null,
+      "pct": null,
+      "noSessionData": true,
       "marketState": "REG_MKT",
       "asOf": null
     },
@@ -169,9 +173,10 @@
       "dp": 2,
       "via": "cnbc:.KS11",
       "price": 5010.04,
-      "prevClose": 5131.24,
-      "change": -121.2,
-      "pct": -2.362,
+      "prevClose": 5010.04,
+      "change": null,
+      "pct": null,
+      "noSessionData": true,
       "marketState": "REG_MKT",
       "asOf": null
     },
@@ -840,10 +845,10 @@
     ]
   },
   "adrPremium": {
-    "converted": 2117.21,
+    "converted": 2100.01,
     "fxAsOf": "2026-12-15",
-    "premiumPct": 5.86,
-    "impliedOpen": 1980,
+    "premiumPct": 5,
+    "impliedOpen": 1964,
     "note": "台積電 ADR 長期有一到二成結構性溢價，看溢價率的『變化』而不是絕對值"
   }
 }
