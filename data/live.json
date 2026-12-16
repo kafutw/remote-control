@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-16T09:59:12.802Z",
-  "generatedAtTaipei": "2026-12-16 17:59:12",
+  "generatedAt": "2026-12-16T11:24:05.814Z",
+  "generatedAtTaipei": "2026-12-16 19:24:05",
   "sources": {
     "note": "每個標的依序嘗試多個來源，實際採用的記在該標的的 via 欄位",
     "order": "台股：證交所 → Stooq → Yahoo　｜　其他：Stooq → Yahoo"
   },
-  "ok": 12,
-  "failed": 2,
+  "ok": 14,
+  "failed": 0,
   "crossCheck": {
     "tsmc": {
       "primary": 2020,
@@ -121,7 +121,15 @@
     "gspc": {
       "name": "標普 500",
       "group": "gspc",
-      "error": "全部來源都失敗｜cnbc:.SPX → 沒有 last 欄位 ｜ twelve:SPX → 沒有設定 TWELVEDATA_KEY（跳過） ｜ stooq:^spx → HTTP 404｜回應開頭「<meta charset=utf-8><title>Stooq</title><center style=font-family:arial;margin-t」 ｜ yahoo:^GSPC → HTTP 429"
+      "dp": 2,
+      "via": "cnbc:.SPX",
+      "price": 6893.46,
+      "prevClose": 6893.46,
+      "change": null,
+      "pct": null,
+      "noSessionData": true,
+      "marketState": "REG_MKT",
+      "asOf": null
     },
     "dji": {
       "name": "道瓊工業",
@@ -141,10 +149,10 @@
       "group": "vix",
       "dp": 2,
       "via": "cnbc:.VIX",
-      "price": 24.46,
+      "price": 24.61,
       "prevClose": 25.4,
-      "change": -0.94,
-      "pct": -3.7008,
+      "change": -0.79,
+      "pct": -3.1102,
       "marketState": "REG_MKT",
       "asOf": null
     },
@@ -163,7 +171,14 @@
     "kospi": {
       "name": "韓國 KOSPI",
       "group": "kospi",
-      "error": "全部來源都失敗｜cnbc:.KS11 → 沒有 last 欄位 ｜ twelve:KS11 → 沒有設定 TWELVEDATA_KEY（跳過） ｜ stooq:^kospi → HTTP 404｜回應開頭「<meta charset=utf-8><title>Stooq</title><center style=font-family:arial;margin-t」 ｜ yahoo:^KS11 → HTTP 429"
+      "dp": 2,
+      "via": "cnbc:.KS11",
+      "price": 5039.69,
+      "prevClose": 5010.04,
+      "change": 29.65,
+      "pct": 0.5918,
+      "marketState": "REG_MKT",
+      "asOf": null
     },
     "txf": {
       "name": "台指期",
