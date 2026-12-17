@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-17T05:08:24.994Z",
-  "generatedAtTaipei": "2026-12-17 13:08:24",
+  "generatedAt": "2026-12-17T07:05:04.483Z",
+  "generatedAtTaipei": "2026-12-17 15:05:04",
   "sources": {
     "note": "每個標的依序嘗試多個來源，實際採用的記在該標的的 via 欄位",
     "order": "台股：證交所 → Stooq → Yahoo　｜　其他：Stooq → Yahoo"
@@ -9,21 +9,21 @@
   "failed": 0,
   "crossCheck": {
     "tsmc": {
-      "primary": 2092.5,
+      "primary": 2090,
       "via": "mis:2330",
       "twse": 2020,
       "agree": null,
       "note": "跳過對帳：mis:2330 是 2026-12-17、證交所是 2026-12-16，不同交易日"
     },
     "e0050": {
-      "primary": 89.725,
+      "primary": 89.95,
       "via": "mis:0050",
       "twse": 86.5,
       "agree": null,
       "note": "跳過對帳：mis:0050 是 2026-12-17、證交所是 2026-12-16，不同交易日"
     },
     "e0056": {
-      "primary": 45.27,
+      "primary": 45.31,
       "via": "mis:0056",
       "twse": 44.17,
       "agree": null,
@@ -36,11 +36,11 @@
       "group": "twii",
       "dp": 2,
       "via": "mis:t00",
-      "price": 38265.95,
+      "price": 38267.23,
       "prevClose": 36866.52,
-      "change": 1399.43,
-      "pct": 3.7959,
-      "marketState": "REG_MKT",
+      "change": 1400.71,
+      "pct": 3.7994,
+      "marketState": "CLOSED",
       "asOf": "2026-12-17"
     },
     "tsmc": {
@@ -48,11 +48,11 @@
       "group": "tsmc",
       "dp": 2,
       "via": "mis:2330",
-      "price": 2092.5,
+      "price": 2090,
       "prevClose": 2020,
-      "change": 72.5,
-      "pct": 3.5891,
-      "marketState": "REG_MKT",
+      "change": 70,
+      "pct": 3.4653,
+      "marketState": "CLOSED",
       "asOf": "2026-12-17"
     },
     "e0050": {
@@ -60,11 +60,11 @@
       "group": "e0050",
       "dp": 2,
       "via": "mis:0050",
-      "price": 89.725,
+      "price": 89.95,
       "prevClose": 86.5,
-      "change": 3.225,
-      "pct": 3.7283,
-      "marketState": "REG_MKT",
+      "change": 3.45,
+      "pct": 3.9884,
+      "marketState": "CLOSED",
       "asOf": "2026-12-17"
     },
     "e0056": {
@@ -72,11 +72,11 @@
       "group": "e0056",
       "dp": 2,
       "via": "mis:0056",
-      "price": 45.27,
+      "price": 45.31,
       "prevClose": 44.17,
-      "change": 1.1,
-      "pct": 2.4904,
-      "marketState": "REG_MKT",
+      "change": 1.14,
+      "pct": 2.5809,
+      "marketState": "CLOSED",
       "asOf": "2026-12-17"
     },
     "adr": {
@@ -150,9 +150,10 @@
       "dp": 2,
       "via": "cnbc:.VIX",
       "price": 23.77,
-      "prevClose": 25.4,
-      "change": -1.63,
-      "pct": -6.4173,
+      "prevClose": 23.77,
+      "change": null,
+      "pct": null,
+      "noSessionData": true,
       "marketState": "REG_MKT",
       "asOf": null
     },
@@ -161,10 +162,10 @@
       "group": "n225",
       "dp": 2,
       "via": "cnbc:.N225",
-      "price": 59620.23,
+      "price": 59765.96,
       "prevClose": 58033.11,
-      "change": 1587.12,
-      "pct": 2.7349,
+      "change": 1732.85,
+      "pct": 2.986,
       "marketState": "REG_MKT",
       "asOf": null
     },
@@ -173,10 +174,10 @@
       "group": "kospi",
       "dp": 2,
       "via": "cnbc:.KS11",
-      "price": 5123.04,
+      "price": 5153.66,
       "prevClose": 5039.69,
-      "change": 83.35,
-      "pct": 1.6539,
+      "change": 113.97,
+      "pct": 2.2614,
       "marketState": "REG_MKT",
       "asOf": null
     },
@@ -185,10 +186,10 @@
       "group": "txf",
       "dp": 0,
       "via": "taifex:TXF",
-      "price": 38416,
+      "price": 38529,
       "prevClose": 36914,
-      "change": 1502,
-      "pct": 4.0689,
+      "change": 1615,
+      "pct": 4.375,
       "marketState": null,
       "asOf": null,
       "contract": "臺指期017"
@@ -465,29 +466,23 @@
     "lit": false,
     "reasons": [],
     "ready": true,
-    "last": 10613.68,
+    "last": 8905.54,
     "reach": {
       "lo": 4754.63,
       "hi": 16800.76,
-      "days": 93,
+      "days": 94,
       "fired": 48,
-      "fireRate": 0.5161290322580645,
+      "fireRate": 0.5106382978723404,
       "breakoutReachable": true
     },
     "thresholds": {
       "breakout": 11000,
       "overheat": 13000
     },
-    "complete": 93,
+    "complete": 94,
     "incomplete": 22,
     "latestPartial": false,
     "series": [
-      {
-        "date": "2026-09-17",
-        "twse": 8666.19,
-        "tpex": 2632.39,
-        "total": 11298.58
-      },
       {
         "date": "2026-09-18",
         "twse": 11423.22,
@@ -841,13 +836,19 @@
         "twse": 8955.45,
         "tpex": 1658.23,
         "total": 10613.68
+      },
+      {
+        "date": "2026-12-17",
+        "twse": 7566.73,
+        "tpex": 1338.81,
+        "total": 8905.54
       }
     ]
   },
   "adrPremium": {
     "converted": 2206.42,
     "fxAsOf": "2026-12-17",
-    "premiumPct": 5.44,
+    "premiumPct": 5.57,
     "impliedOpen": null,
     "note": "台積電 ADR 長期有一到二成結構性溢價，看溢價率的『變化』而不是絕對值"
   }
