@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-17T10:52:59.344Z",
-  "generatedAtTaipei": "2026-12-17 18:52:59",
+  "generatedAt": "2026-12-17T11:55:21.864Z",
+  "generatedAtTaipei": "2026-12-17 19:55:21",
   "sources": {
     "note": "每個標的依序嘗試多個來源，實際採用的記在該標的的 via 欄位",
     "order": "台股：證交所 → Stooq → Yahoo　｜　其他：Stooq → Yahoo"
@@ -149,10 +149,10 @@
       "group": "vix",
       "dp": 2,
       "via": "cnbc:.VIX",
-      "price": 21.92,
+      "price": 22.03,
       "prevClose": 23.77,
-      "change": -1.85,
-      "pct": -7.7829,
+      "change": -1.74,
+      "pct": -7.3202,
       "marketState": "REG_MKT",
       "asOf": null
     },
