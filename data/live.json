@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-18T01:51:08.135Z",
-  "generatedAtTaipei": "2026-12-18 09:51:08",
+  "generatedAt": "2026-12-18T04:36:00.146Z",
+  "generatedAtTaipei": "2026-12-18 12:36:00",
   "sources": {
     "note": "每個標的依序嘗試多個來源，實際採用的記在該標的的 via 欄位",
     "order": "台股：證交所 → Stooq → Yahoo　｜　其他：Stooq → Yahoo"
@@ -79,7 +79,7 @@
       "change": null,
       "pct": null,
       "noSessionData": true,
-      "marketState": "REG_MKT",
+      "marketState": "PRE_MKT",
       "asOf": null
     },
     "sox": {
@@ -147,10 +147,10 @@
       "group": "n225",
       "dp": 2,
       "via": "cnbc:.N225",
-      "price": 60428.58,
+      "price": 60560.64,
       "prevClose": 59765.96,
-      "change": 662.62,
-      "pct": 1.1087,
+      "change": 794.68,
+      "pct": 1.3297,
       "marketState": "REG_MKT",
       "asOf": null
     },
@@ -159,10 +159,10 @@
       "group": "kospi",
       "dp": 2,
       "via": "cnbc:.KS11",
-      "price": 5153.61,
+      "price": 5162.87,
       "prevClose": 5153.66,
-      "change": -0.05,
-      "pct": -0.001,
+      "change": 9.21,
+      "pct": 0.1787,
       "marketState": "REG_MKT",
       "asOf": null
     },
@@ -171,10 +171,10 @@
       "group": "txf",
       "dp": 0,
       "via": "taifex:TXF",
-      "price": 39014,
+      "price": 38609,
       "prevClose": 38537,
-      "change": 477,
-      "pct": 1.2378,
+      "change": 72,
+      "pct": 0.1868,
       "marketState": null,
       "asOf": null,
       "contract": "臺指期017"
