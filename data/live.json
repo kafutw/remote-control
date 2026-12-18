@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-18T08:47:21.823Z",
-  "generatedAtTaipei": "2026-12-18 16:47:21",
+  "generatedAt": "2026-12-18T10:27:04.837Z",
+  "generatedAtTaipei": "2026-12-18 18:27:04",
   "sources": {
     "note": "每個標的依序嘗試多個來源，實際採用的記在該標的的 via 欄位",
     "order": "台股：證交所 → Stooq → Yahoo　｜　其他：Stooq → Yahoo"
@@ -149,10 +149,10 @@
       "group": "vix",
       "dp": 2,
       "via": "cnbc:.VIX",
-      "price": 21.03,
+      "price": 20.85,
       "prevClose": 20.38,
-      "change": 0.65,
-      "pct": 3.1894,
+      "change": 0.47,
+      "pct": 2.3062,
       "marketState": "REG_MKT",
       "asOf": null
     },
@@ -462,25 +462,27 @@
     }
   },
   "volume": {
-    "lit": false,
-    "reasons": [],
+    "lit": true,
+    "reasons": [
+      "成交值突破 1.10 兆"
+    ],
     "ready": true,
-    "last": 8987.46,
+    "last": 12497.14,
     "reach": {
       "lo": 4754.63,
       "hi": 16800.76,
-      "days": 94,
-      "fired": 48,
-      "fireRate": 0.5106382978723404,
+      "days": 95,
+      "fired": 49,
+      "fireRate": 0.5157894736842106,
       "breakoutReachable": true
     },
     "thresholds": {
       "breakout": 11000,
       "overheat": 13000
     },
-    "complete": 94,
-    "incomplete": 23,
-    "latestPartial": true,
+    "complete": 95,
+    "incomplete": 22,
+    "latestPartial": false,
     "series": [
       {
         "date": "2026-09-21",
@@ -838,9 +840,9 @@
       },
       {
         "date": "2026-12-18",
-        "twse": 10436.06,
-        "tpex": null,
-        "total": null
+        "twse": 10597.04,
+        "tpex": 1900.1,
+        "total": 12497.14
       }
     ]
   },
