@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-18T06:27:49.559Z",
-  "generatedAtTaipei": "2026-12-18 14:27:49",
+  "generatedAt": "2026-12-18T08:47:21.823Z",
+  "generatedAtTaipei": "2026-12-18 16:47:21",
   "sources": {
     "note": "每個標的依序嘗試多個來源，實際採用的記在該標的的 via 欄位",
     "order": "台股：證交所 → Stooq → Yahoo　｜　其他：Stooq → Yahoo"
@@ -149,10 +149,10 @@
       "group": "vix",
       "dp": 2,
       "via": "cnbc:.VIX",
-      "price": 20.38,
-      "prevClose": 23.77,
-      "change": -3.39,
-      "pct": -14.2617,
+      "price": 21.03,
+      "prevClose": 20.38,
+      "change": 0.65,
+      "pct": 3.1894,
       "marketState": "REG_MKT",
       "asOf": null
     },
@@ -161,10 +161,10 @@
       "group": "n225",
       "dp": 2,
       "via": "cnbc:.N225",
-      "price": 60339.66,
+      "price": 60482.35,
       "prevClose": 59765.96,
-      "change": 573.7,
-      "pct": 0.9599,
+      "change": 716.39,
+      "pct": 1.1987,
       "marketState": "REG_MKT",
       "asOf": null
     },
@@ -173,10 +173,10 @@
       "group": "kospi",
       "dp": 2,
       "via": "cnbc:.KS11",
-      "price": 5118.1,
+      "price": 5150.48,
       "prevClose": 5153.66,
-      "change": -35.56,
-      "pct": -0.69,
+      "change": -3.18,
+      "pct": -0.0617,
       "marketState": "REG_MKT",
       "asOf": null
     },
@@ -479,15 +479,9 @@
       "overheat": 13000
     },
     "complete": 94,
-    "incomplete": 22,
-    "latestPartial": false,
+    "incomplete": 23,
+    "latestPartial": true,
     "series": [
-      {
-        "date": "2026-09-18",
-        "twse": 11423.22,
-        "tpex": 2674.7,
-        "total": 14097.92
-      },
       {
         "date": "2026-09-21",
         "twse": 8668.18,
@@ -841,6 +835,12 @@
         "twse": 7648.65,
         "tpex": 1338.81,
         "total": 8987.46
+      },
+      {
+        "date": "2026-12-18",
+        "twse": 10436.06,
+        "tpex": null,
+        "total": null
       }
     ]
   },
