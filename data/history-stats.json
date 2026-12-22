@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-22T03:32:25.278Z",
+  "generatedAt": "2026-12-22T05:59:28.187Z",
   "ma": 60,
   "confirm": 3,
   "stocks": {
     "2330": {
       "name": "台積電",
       "from": "2024-02-01",
-      "to": "2026-12-21",
-      "sessions": 697,
+      "to": "2026-12-22",
+      "sessions": 698,
       "splitsApplied": [],
       "breaks": 18,
       "eff": 8,
       "fake": 10,
-      "perYear": 6.38,
+      "perYear": 6.37,
       "deepMed": -6.22,
       "deepQ25": -11.73,
       "deepQ75": -0.8,
@@ -35,13 +35,13 @@
     "0050": {
       "name": "元大台灣 50",
       "from": "2024-02-01",
-      "to": "2026-12-21",
-      "sessions": 692,
+      "to": "2026-12-22",
+      "sessions": 693,
       "splitsApplied": [],
       "breaks": 20,
       "eff": 7,
       "fake": 13,
-      "perYear": 7.14,
+      "perYear": 7.13,
       "deepMed": -8.6,
       "deepQ25": -20.59,
       "deepQ75": -1.11,
@@ -63,8 +63,8 @@
     "0056": {
       "name": "元大高股息",
       "from": "2024-02-01",
-      "to": "2026-12-21",
-      "sessions": 697,
+      "to": "2026-12-22",
+      "sessions": 698,
       "splitsApplied": [],
       "breaks": 17,
       "eff": 13,
@@ -96,6 +96,6 @@
     }
   },
   "window": "2024/02 ～ 2026/12",
-  "coverageTo": "2026-12-21",
-  "staleDays": 1
+  "coverageTo": "2026-12-22",
+  "staleDays": 0
 }
