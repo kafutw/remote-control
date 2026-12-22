@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-22T05:59:28.149Z",
-  "generatedAtTaipei": "2026-12-22 13:59:28",
+  "generatedAt": "2026-12-22T07:30:49.661Z",
+  "generatedAtTaipei": "2026-12-22 15:30:49",
   "sources": {
     "note": "每個標的依序嘗試多個來源，實際採用的記在該標的的 via 欄位",
     "order": "台股：證交所 → Stooq → Yahoo　｜　其他：Stooq → Yahoo"
@@ -150,9 +150,10 @@
       "dp": 2,
       "via": "cnbc:.VIX",
       "price": 17,
-      "prevClose": 17.39,
-      "change": -0.39,
-      "pct": -2.2427,
+      "prevClose": 17,
+      "change": null,
+      "pct": null,
+      "noSessionData": true,
       "marketState": "REG_MKT",
       "asOf": null
     },
@@ -161,10 +162,10 @@
       "group": "n225",
       "dp": 2,
       "via": "cnbc:.N225",
-      "price": 61100.58,
+      "price": 61013.6,
       "prevClose": 61438.76,
-      "change": -338.18,
-      "pct": -0.5504,
+      "change": -425.16,
+      "pct": -0.692,
       "marketState": "REG_MKT",
       "asOf": null
     },
@@ -173,10 +174,10 @@
       "group": "kospi",
       "dp": 2,
       "via": "cnbc:.KS11",
-      "price": 5156.26,
+      "price": 5173.41,
       "prevClose": 5290.34,
-      "change": -134.08,
-      "pct": -2.5344,
+      "change": -116.93,
+      "pct": -2.2103,
       "marketState": "REG_MKT",
       "asOf": null
     },
@@ -465,29 +466,23 @@
     "lit": false,
     "reasons": [],
     "ready": true,
-    "last": 8938.5,
+    "last": 9218.33,
     "reach": {
       "lo": 4754.63,
       "hi": 16800.76,
-      "days": 96,
+      "days": 97,
       "fired": 49,
-      "fireRate": 0.5104166666666666,
+      "fireRate": 0.5051546391752577,
       "breakoutReachable": true
     },
     "thresholds": {
       "breakout": 11000,
       "overheat": 13000
     },
-    "complete": 96,
+    "complete": 97,
     "incomplete": 22,
     "latestPartial": false,
     "series": [
-      {
-        "date": "2026-09-22",
-        "twse": 10787.76,
-        "tpex": 2768.96,
-        "total": 13556.72
-      },
       {
         "date": "2026-09-23",
         "twse": 8946.51,
@@ -841,6 +836,12 @@
         "twse": 7536.53,
         "tpex": 1401.97,
         "total": 8938.5
+      },
+      {
+        "date": "2026-12-22",
+        "twse": 7260.05,
+        "tpex": 1958.28,
+        "total": 9218.33
       }
     ]
   },
