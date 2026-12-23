@@ -29,6 +29,8 @@ claude.ai Skill（**手機 claude.ai 聊天用的主路線，2026-10-05 已安�
 - 打包：`cd /mnt/skills/examples/skill-creator && python3 -m scripts.package_skill <repo>/skills/case-intake <repo>/skills`，把 `skills/case-intake.skill` 上傳到 claude.ai（Customize → Skills）。
 - claude.ai 網路設定的 Additional allowed domains 要加 `api.notion.com`（上傳檔案用）。
 - 建案不設頁面 icon（使用者說眼花繚亂）。
+- 每次建案或更新案件，回覆第一行都要給可點的 Notion 超連結（使用者要點進去檢查）。
+- 資訊不完整先去來源抓（Gmail 截圖就用 Gmail 工具查整串信、IG 就查 IG），抓不到才問使用者。
 - 2026-11-21 主控台新增欄位「🔵 競業範圍」（文字），寫「限制什麼＋期間」供新邀約比對。
 - 已實測：`create-file-upload` → `scripts/notion_upload.py` POST → `update-page` 用 `{"type":"file_upload","file_upload":{"id":...}}` 掛到檔案欄位可行（中文檔名 OK、同欄多檔要同一陣列送）。限制：create-pages 的 properties 不能直接放 file_upload id；欄位已有檔案時舊 id 送不回去，會被覆蓋，改放頁面內文。
 
