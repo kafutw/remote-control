@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T12:41:42.566Z",
+  "generatedAt": "2026-12-24T02:57:24.430Z",
   "ma": 60,
   "confirm": 3,
   "stocks": {
@@ -97,5 +97,5 @@
   },
   "window": "2024/02 ～ 2026/12",
   "coverageTo": "2026-12-23",
-  "staleDays": 0
+  "staleDays": 1
 }
