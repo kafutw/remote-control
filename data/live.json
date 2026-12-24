@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-24T05:27:33.167Z",
-  "generatedAtTaipei": "2026-12-24 13:27:33",
+  "generatedAt": "2026-12-24T07:19:09.669Z",
+  "generatedAtTaipei": "2026-12-24 15:19:09",
   "sources": {
     "note": "每個標的依序嘗試多個來源，實際採用的記在該標的的 via 欄位",
     "order": "台股：證交所 → Stooq → Yahoo　｜　其他：Stooq → Yahoo"
@@ -16,14 +16,14 @@
       "note": "跳過對帳：mis:2330 是 2026-12-24、證交所是 2026-12-23，不同交易日"
     },
     "e0050": {
-      "primary": 89.2,
+      "primary": 89.25,
       "via": "mis:0050",
       "twse": 87.05,
       "agree": null,
       "note": "跳過對帳：mis:0050 是 2026-12-24、證交所是 2026-12-23，不同交易日"
     },
     "e0056": {
-      "primary": 44.724999999999994,
+      "primary": 44.76,
       "via": "mis:0056",
       "twse": 44.32,
       "agree": null,
@@ -36,11 +36,11 @@
       "group": "twii",
       "dp": 2,
       "via": "mis:t00",
-      "price": 38031.67,
+      "price": 38040.02,
       "prevClose": 37271.13,
-      "change": 760.54,
-      "pct": 2.0406,
-      "marketState": "REG_MKT",
+      "change": 768.89,
+      "pct": 2.063,
+      "marketState": "CLOSED",
       "asOf": "2026-12-24"
     },
     "tsmc": {
@@ -52,7 +52,7 @@
       "prevClose": 2065,
       "change": 55,
       "pct": 2.6634,
-      "marketState": "REG_MKT",
+      "marketState": "CLOSED",
       "asOf": "2026-12-24"
     },
     "e0050": {
@@ -60,11 +60,11 @@
       "group": "e0050",
       "dp": 2,
       "via": "mis:0050",
-      "price": 89.2,
+      "price": 89.25,
       "prevClose": 87.05,
-      "change": 2.15,
-      "pct": 2.4698,
-      "marketState": "REG_MKT",
+      "change": 2.2,
+      "pct": 2.5273,
+      "marketState": "CLOSED",
       "asOf": "2026-12-24"
     },
     "e0056": {
@@ -72,11 +72,11 @@
       "group": "e0056",
       "dp": 2,
       "via": "mis:0056",
-      "price": 44.724999999999994,
+      "price": 44.76,
       "prevClose": 44.32,
-      "change": 0.405,
-      "pct": 0.9138,
-      "marketState": "REG_MKT",
+      "change": 0.44,
+      "pct": 0.9928,
+      "marketState": "CLOSED",
       "asOf": "2026-12-24"
     },
     "adr": {
@@ -150,9 +150,10 @@
       "dp": 2,
       "via": "cnbc:.VIX",
       "price": 15.68,
-      "prevClose": 17.35,
-      "change": -1.67,
-      "pct": -9.6254,
+      "prevClose": 15.68,
+      "change": null,
+      "pct": null,
+      "noSessionData": true,
       "marketState": "REG_MKT",
       "asOf": null
     },
@@ -161,10 +162,10 @@
       "group": "n225",
       "dp": 2,
       "via": "cnbc:.N225",
-      "price": 60513.89,
+      "price": 60615.39,
       "prevClose": 60196.63,
-      "change": 317.26,
-      "pct": 0.527,
+      "change": 418.76,
+      "pct": 0.6957,
       "marketState": "REG_MKT",
       "asOf": null
     },
@@ -173,10 +174,10 @@
       "group": "kospi",
       "dp": 2,
       "via": "cnbc:.KS11",
-      "price": 5231.11,
+      "price": 5246.43,
       "prevClose": 5223.44,
-      "change": 7.67,
-      "pct": 0.1468,
+      "change": 22.99,
+      "pct": 0.4401,
       "marketState": "REG_MKT",
       "asOf": null
     },
@@ -185,10 +186,10 @@
       "group": "txf",
       "dp": 0,
       "via": "taifex:TXF",
-      "price": 38280,
+      "price": 38306,
       "prevClose": 37364,
-      "change": 916,
-      "pct": 2.4516,
+      "change": 942,
+      "pct": 2.5211,
       "marketState": null,
       "asOf": null,
       "contract": "臺指期017"
@@ -465,29 +466,23 @@
     "lit": false,
     "reasons": [],
     "ready": true,
-    "last": 8863.1,
+    "last": 7272.8,
     "reach": {
       "lo": 4754.63,
       "hi": 16800.76,
-      "days": 98,
+      "days": 99,
       "fired": 49,
-      "fireRate": 0.5,
+      "fireRate": 0.494949494949495,
       "breakoutReachable": true
     },
     "thresholds": {
       "breakout": 11000,
       "overheat": 13000
     },
-    "complete": 98,
+    "complete": 99,
     "incomplete": 22,
     "latestPartial": false,
     "series": [
-      {
-        "date": "2026-09-24",
-        "twse": 7755.91,
-        "tpex": 1948.57,
-        "total": 9704.48
-      },
       {
         "date": "2026-09-29",
         "twse": 8361.45,
@@ -841,6 +836,12 @@
         "twse": 7329.87,
         "tpex": 1533.23,
         "total": 8863.1
+      },
+      {
+        "date": "2026-12-24",
+        "twse": 5864.89,
+        "tpex": 1407.91,
+        "total": 7272.8
       }
     ]
   },
