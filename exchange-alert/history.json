@@ -2648,13 +2648,22 @@
       "source": "open.er-api.com(國際中價)",
       "asof": "2026-12-25 08:02",
       "fetched": "2026-12-26 00:45"
+    },
+    {
+      "date": "2026-12-28",
+      "usd_twd": 33.0475,
+      "usd_jpy": 161.92,
+      "jpy_twd": 0.2041,
+      "source": "open.er-api.com(國際中價)",
+      "asof": "2026-12-28 08:02",
+      "fetched": "2026-12-28 16:41"
     }
   ],
   "last_alerts": {
-    "usdtwd_high": "2026-12-25",
+    "usdtwd_high": "2026-12-28",
     "jpy_cheap": "2026-09-02",
     "roll_usd_twd_high": "2026-12-15",
-    "usdtwd_very_high": "2026-12-25"
+    "usdtwd_very_high": "2026-12-28"
   },
   "backfilled": true
 }
