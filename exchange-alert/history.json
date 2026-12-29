@@ -2665,14 +2665,14 @@
       "jpy_twd": 0.20368,
       "source": "open.er-api.com(國際中價)",
       "asof": "2026-12-29 08:02",
-      "fetched": "2026-12-29 16:43"
+      "fetched": "2026-12-30 01:28"
     }
   ],
   "last_alerts": {
-    "usdtwd_high": "2026-12-28",
+    "usdtwd_high": "2026-12-29",
     "jpy_cheap": "2026-09-02",
     "roll_usd_twd_high": "2026-12-15",
-    "usdtwd_very_high": "2026-12-28"
+    "usdtwd_very_high": "2026-12-29"
   },
   "backfilled": true
 }
