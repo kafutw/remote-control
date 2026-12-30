@@ -2674,14 +2674,14 @@
       "jpy_twd": 0.20318,
       "source": "open.er-api.com(國際中價)",
       "asof": "2026-12-30 08:02",
-      "fetched": "2026-12-30 16:22"
+      "fetched": "2026-12-31 01:13"
     }
   ],
   "last_alerts": {
-    "usdtwd_high": "2026-12-29",
+    "usdtwd_high": "2026-12-30",
     "jpy_cheap": "2026-09-02",
     "roll_usd_twd_high": "2026-12-15",
-    "usdtwd_very_high": "2026-12-29"
+    "usdtwd_very_high": "2026-12-30"
   },
   "backfilled": true
 }
