@@ -2666,6 +2666,15 @@
       "source": "open.er-api.com(國際中價)",
       "asof": "2026-12-29 08:02",
       "fetched": "2026-12-30 01:28"
+    },
+    {
+      "date": "2026-12-30",
+      "usd_twd": 33.0524,
+      "usd_jpy": 162.679,
+      "jpy_twd": 0.20318,
+      "source": "open.er-api.com(國際中價)",
+      "asof": "2026-12-30 08:02",
+      "fetched": "2026-12-30 16:22"
     }
   ],
   "last_alerts": {
