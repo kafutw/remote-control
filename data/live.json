@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-30T05:34:33.116Z",
-  "generatedAtTaipei": "2026-12-30 13:34:33",
+  "generatedAt": "2026-12-30T07:49:16.575Z",
+  "generatedAtTaipei": "2026-12-30 15:49:16",
   "sources": {
     "note": "每個標的依序嘗試多個來源，實際採用的記在該標的的 via 欄位",
     "order": "台股：證交所 → Stooq → Yahoo　｜　其他：Stooq → Yahoo"
   },
-  "ok": 13,
-  "failed": 1,
+  "ok": 14,
+  "failed": 0,
   "crossCheck": {
     "tsmc": {
       "primary": 2175,
@@ -36,10 +36,10 @@
       "group": "twii",
       "dp": 2,
       "via": "mis:t00",
-      "price": 39082.23,
+      "price": 39075.91,
       "prevClose": 38774.44,
-      "change": 307.79,
-      "pct": 0.7938,
+      "change": 301.47,
+      "pct": 0.7775,
       "marketState": "CLOSED",
       "asOf": "2026-12-30"
     },
@@ -150,9 +150,10 @@
       "dp": 2,
       "via": "cnbc:.VIX",
       "price": 15.55,
-      "prevClose": 15.43,
-      "change": 0.12,
-      "pct": 0.7777,
+      "prevClose": 15.55,
+      "change": null,
+      "pct": null,
+      "noSessionData": true,
       "marketState": "REG_MKT",
       "asOf": null
     },
@@ -161,10 +162,10 @@
       "group": "n225",
       "dp": 2,
       "via": "cnbc:.N225",
-      "price": 61038.72,
+      "price": 61060.46,
       "prevClose": 60755.81,
-      "change": 282.91,
-      "pct": 0.4657,
+      "change": 304.65,
+      "pct": 0.5014,
       "marketState": "REG_MKT",
       "asOf": null
     },
@@ -173,17 +174,25 @@
       "group": "kospi",
       "dp": 2,
       "via": "cnbc:.KS11",
-      "price": 5168.06,
+      "price": 5177.8,
       "prevClose": 5238.44,
-      "change": -70.38,
-      "pct": -1.3435,
+      "change": -60.64,
+      "pct": -1.1576,
       "marketState": "REG_MKT",
       "asOf": null
     },
     "txf": {
       "name": "台指期",
       "group": "txf",
-      "error": "全部來源都失敗｜taifex:TXF → HTTP 522｜{\"type\":\"https://developers.cloudflare.com/support/troubleshooting/http-status-c"
+      "dp": 0,
+      "via": "taifex:TXF",
+      "price": 39205,
+      "prevClose": 39079,
+      "change": 126,
+      "pct": 0.3224,
+      "marketState": null,
+      "asOf": null,
+      "contract": "臺指期017"
     },
     "usdtwd": {
       "name": "USD／TWD",
@@ -457,29 +466,23 @@
     "lit": false,
     "reasons": [],
     "ready": true,
-    "last": 6841.25,
+    "last": 6230.38,
     "reach": {
       "lo": 4754.63,
       "hi": 16800.76,
-      "days": 101,
+      "days": 102,
       "fired": 49,
-      "fireRate": 0.48514851485148514,
+      "fireRate": 0.4803921568627451,
       "breakoutReachable": true
     },
     "thresholds": {
       "breakout": 11000,
       "overheat": 13000
     },
-    "complete": 101,
+    "complete": 102,
     "incomplete": 22,
     "latestPartial": false,
     "series": [
-      {
-        "date": "2026-10-01",
-        "twse": 8740.46,
-        "tpex": 2558.27,
-        "total": 11298.73
-      },
       {
         "date": "2026-10-02",
         "twse": 9382.22,
@@ -833,6 +836,12 @@
         "twse": 5451.98,
         "tpex": 1389.27,
         "total": 6841.25
+      },
+      {
+        "date": "2026-12-30",
+        "twse": 4695.08,
+        "tpex": 1535.3,
+        "total": 6230.38
       }
     ]
   },
