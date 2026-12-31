@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-31T05:35:39.142Z",
-  "generatedAtTaipei": "2026-12-31 13:35:39",
+  "generatedAt": "2026-12-31T07:52:56.843Z",
+  "generatedAtTaipei": "2026-12-31 15:52:56",
   "sources": {
     "note": "每個標的依序嘗試多個來源，實際採用的記在該標的的 via 欄位",
     "order": "台股：證交所 → Stooq → Yahoo　｜　其他：Stooq → Yahoo"
@@ -150,9 +150,10 @@
       "dp": 2,
       "via": "cnbc:.VIX",
       "price": 16.82,
-      "prevClose": 15.55,
-      "change": 1.27,
-      "pct": 8.1672,
+      "prevClose": 16.82,
+      "change": null,
+      "pct": null,
+      "noSessionData": true,
       "marketState": "REG_MKT",
       "asOf": null
     },
@@ -185,10 +186,10 @@
       "group": "txf",
       "dp": 0,
       "via": "taifex:TXF",
-      "price": 38925,
+      "price": 38870,
       "prevClose": 39190,
-      "change": -265,
-      "pct": -0.6762,
+      "change": -320,
+      "pct": -0.8165,
       "marketState": null,
       "asOf": null,
       "contract": "臺指期017"
@@ -465,29 +466,23 @@
     "lit": false,
     "reasons": [],
     "ready": true,
-    "last": 6285.49,
+    "last": 7075.61,
     "reach": {
       "lo": 4754.63,
       "hi": 16800.76,
-      "days": 102,
+      "days": 103,
       "fired": 49,
-      "fireRate": 0.4803921568627451,
+      "fireRate": 0.47572815533980584,
       "breakoutReachable": true
     },
     "thresholds": {
       "breakout": 11000,
       "overheat": 13000
     },
-    "complete": 102,
+    "complete": 103,
     "incomplete": 22,
     "latestPartial": false,
     "series": [
-      {
-        "date": "2026-10-02",
-        "twse": 9382.22,
-        "tpex": 2729.92,
-        "total": 12112.14
-      },
       {
         "date": "2026-10-05",
         "twse": 12110.41,
@@ -841,6 +836,12 @@
         "twse": 4750.19,
         "tpex": 1535.3,
         "total": 6285.49
+      },
+      {
+        "date": "2026-12-31",
+        "twse": 5484.46,
+        "tpex": 1591.15,
+        "total": 7075.61
       }
     ]
   },
