@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2027-01-01T08:03:28.694Z",
-  "generatedAtTaipei": "2027-01-01 16:03:28",
+  "generatedAt": "2027-01-01T10:07:05.948Z",
+  "generatedAtTaipei": "2027-01-01 18:07:05",
   "sources": {
     "note": "每個標的依序嘗試多個來源，實際採用的記在該標的的 via 欄位",
     "order": "台股：證交所 → Stooq → Yahoo　｜　其他：Stooq → Yahoo"
